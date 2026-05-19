@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab2ArtSpace</string>
+
+    <string name="previous">Назад</string>
+    <string name="next">Вперед</string>
+
+    <string name="photo1_title">Юрий Гагарин</string>
+    <string name="photo1_author">Photo by visitudmurtia.org</string>
+
+    <string name="photo2_title">Трокаю Борисову</string>
+    <string name="photo2_author">Photo by visitudmurtia.org</string>
+
+    <string name="photo3_title">Е. М. Кунгурцеву</string>
+    <string name="photo3_author">Photo by visitudmurtia.org</string>
+</resources>
